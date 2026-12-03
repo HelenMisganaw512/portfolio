@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="450" viewBox="0 0 800 450" fill="none">
+  <defs>
+    <linearGradient id="background" x1="20" y1="0" x2="780" y2="450" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#25203A"/>
+      <stop offset=".48" stop-color="#191A29"/>
+      <stop offset="1" stop-color="#141622"/>
+    </linearGradient>
+    <linearGradient id="board" x1="80" y1="83" x2="720" y2="416" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#1D2031"/>
+      <stop offset="1" stop-color="#171927"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="450" fill="url(#background)"/>
+  <circle cx="744" cy="50" r="115" fill="#AA8BFF" fill-opacity=".08"/>
+  <rect x="34" y="28" width="732" height="394" rx="14" fill="url(#board)" stroke="#FFFFFF" stroke-opacity=".12"/>
+  <rect x="34.5" y="28.5" width="731" height="47" rx="13.5" fill="#202235"/>
+  <rect x="57" y="45" width="13" height="13" rx="4" fill="#AA8BFF"/>
+  <text x="79" y="56" fill="#F3F2F7" font-family="Arial, sans-serif" font-size="12" font-weight="700">My Tasks</text>
+  <rect x="127" y="50" width="54" height="6" rx="3" fill="#77798D" fill-opacity=".65"/>
+  <rect x="666" y="40" width="77" height="25" rx="6" fill="#AA8BFF"/>
+  <path d="M679 52.5h11m-5.5-5.5v11" stroke="#211935" stroke-width="1.5" stroke-linecap="round"/>
+  <text x="696" y="55" fill="#211935" font-family="Arial, sans-serif" font-size="9" font-weight="700">Add task</text>
+  <rect x="54" y="96" width="219" height="301" rx="9" fill="#171927" stroke="#FFFFFF" stroke-opacity=".07"/>
+  <circle cx="73" cy="116" r="4" fill="#AA8BFF"/>
+  <text x="85" y="120" fill="#E9E7F0" font-family="Arial, sans-serif" font-size="11" font-weight="700">To Do</text>
+  <rect x="234" y="107" width="21" height="17" rx="5" fill="#25283A"/>
+  <text x="242" y="119" fill="#A4A4B5" font-family="Arial, sans-serif" font-size="8">3</text>
+  <rect x="66" y="139" width="195" height="67" rx="7" fill="#212335" stroke="#FFFFFF" stroke-opacity=".07"/>
+  <text x="78" y="158" fill="#F3F2F7" font-family="Arial, sans-serif" font-size="10" font-weight="700">Plan weekly study goals</text>
+  <rect x="78" y="169" width="69" height="15" rx="4" fill="#AA8BFF" fill-opacity=".15"/>
+  <text x="85" y="179" fill="#C1AAFF" font-family="Arial, sans-serif" font-size="7">Personal</text>
+  <circle cx="244" cy="184" r="7" fill="#AA8BFF" fill-opacity=".25"/>
+  <rect x="66" y="216" width="195" height="67" rx="7" fill="#212335" stroke="#FFFFFF" stroke-opacity=".07"/>
+  <text x="78" y="235" fill="#F3F2F7" font-family="Arial, sans-serif" font-size="10" font-weight="700">Review Java notes</text>
+  <rect x="78" y="246" width="55" height="15" rx="4" fill="#79C6A0" fill-opacity=".13"/>
+  <text x="85" y="256" fill="#8FD5AE" font-family="Arial, sans-serif" font-size="7">Learning</text>
+  <rect x="66" y="293" width="195" height="67" rx="7" fill="#212335" stroke="#FFFFFF" stroke-opacity=".07"/>
+  <text x="78" y="312" fill="#F3F2F7" font-family="Arial, sans-serif" font-size="10" font-weight="700">Sketch project ideas</text>
+  <rect x="78" y="323" width="61" height="15" rx="4" fill="#E7BE76" fill-opacity=".13"/>
+  <text x="85" y="333" fill="#E7BE76" font-family="Arial, sans-serif" font-size="7">Projects</text>
+  <rect x="291" y="96" width="219" height="301" rx="9" fill="#171927" stroke="#FFFFFF" stroke-opacity=".07"/>
+  <circle cx="310" cy="116" r="4" fill="#E7BE76"/>
+  <text x="322" y="120" fill="#E9E7F0" font-family="Arial, sans-serif" font-size="11" font-weight="700">In Progress</text>
+  <rect x="471" y="107" width="21" height="17" rx="5" fill="#25283A"/>
+  <text x="479" y="119" fill="#A4A4B5" font-family="Arial, sans-serif" font-size="8">2</text>
+  <rect x="303" y="139" width="195" height="67" rx="7" fill="#212335" stroke="#FFFFFF" stroke-opacity=".07"/>
+  <text x="315" y="158" fill="#F3F2F7" font-family="Arial, sans-serif" font-size="10" font-weight="700">Build portfolio page</text>
+  <rect x="315" y="169" width="61" height="15" rx="4" fill="#AA8BFF" fill-opacity=".15"/>
+  <text x="322" y="179" fill="#C1AAFF" font-family="Arial, sans-serif" font-size="7">Projects</text>
+  <rect x="303" y="216" width="195" height="67" rx="7" fill="#212335" stroke="#FFFFFF" stroke-opacity=".07"/>
+  <text x="315" y="235" fill="#F3F2F7" font-family="Arial, sans-serif" font-size="10" font-weight="700">Practice JavaScript</text>
+  <rect x="315" y="246" width="55" height="15" rx="4" fill="#79C6A0" fill-opacity=".13"/>
+  <text x="322" y="256" fill="#8FD5AE" font-family="Arial, sans-serif" font-size="7">Learning</text>
+  <rect x="528" y="96" width="219" height="301" rx="9" fill="#171927" stroke="#FFFFFF" stroke-opacity=".07"/>
+  <circle cx="547" cy="116" r="4" fill="#79C6A0"/>
+  <text x="559" y="120" fill="#E9E7F0" font-family="Arial, sans-serif" font-size="11" font-weight="700">Completed</text>
+  <rect x="708" y="107" width="21" height="17" rx="5" fill="#25283A"/>
+  <text x="716" y="119" fill="#A4A4B5" font-family="Arial, sans-serif" font-size="8">2</text>
+  <rect x="540" y="139" width="195" height="67" rx="7" fill="#212335" stroke="#FFFFFF" stroke-opacity=".07"/>
+  <text x="552" y="158" fill="#F3F2F7" font-family="Arial, sans-serif" font-size="10" font-weight="700">Finish quiz app</text>
+  <rect x="552" y="169" width="50" height="15" rx="4" fill="#79C6A0" fill-opacity=".13"/>
+  <text x="559" y="179" fill="#8FD5AE" font-family="Arial, sans-serif" font-size="7">Complete</text>
+  <path d="m709 163 3 3 6-7" stroke="#8FD5AE" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="540" y="216" width="195" height="67" rx="7" fill="#212335" stroke="#FFFFFF" stroke-opacity=".07"/>
+  <text x="552" y="235" fill="#F3F2F7" font-family="Arial, sans-serif" font-size="10" font-weight="700">Organize project files</text>
+  <rect x="552" y="246" width="50" height="15" rx="4" fill="#79C6A0" fill-opacity=".13"/>
+  <text x="559" y="256" fill="#8FD5AE" font-family="Arial, sans-serif" font-size="7">Complete</text>
+  <path d="m709 240 3 3 6-7" stroke="#8FD5AE" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

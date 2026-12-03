@@ -1,58 +1,455 @@
-<!DOCTYPE html>
-<html>
-    <head>
-        <title>Helen's Portfolio</title>
-        <link rel="stylesheet" href="style.css">
-        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
-    </head>
-    <body>
-        <header>
-            <img src="mypic.JPG" alt="Helen's profile picture" class="profile-pic">
-            <h1>Helen</h1>
-            <nav>
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <meta name="description"
+        content="Helen Misganaw - Software Engineering student and aspiring Full-Stack Developer. Explore my projects, skills, and experience." />
+    <meta name="theme-color" content="#10111b" />
+
+    <title>Helen Misganaw | Full-Stack Developer</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap"
+        rel="stylesheet" />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- JavaScript -->
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a class="brand" href="#home" aria-label="Helen, home">
+                helen<span>.</span>
+            </a>
+
+            <!-- Mobile Menu Button -->
+            <button class="menu-toggle" type="button" aria-label="Open navigation menu" aria-controls="main-navigation"
+                aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+
+            <!-- Main Navigation -->
+            <nav class="site-nav" id="main-navigation" aria-label="Main navigation">
                 <a href="#about">About</a>
                 <a href="#skills">Skills</a>
                 <a href="#projects">Projects</a>
+                <a href="#education">Education</a>
                 <a href="#contact">Contact</a>
-</nav>
-        </header>
+            </nav>
+        </div>
+    </header>
 
-        <section id="about">
-            <h2>About Me</h2>
-            <p>Hi i am Helen a software enginnering student who is trying to achive my goals and become a frontend developer.</p>
+    <main id="main-content">
+
+        <section class="hero page-width" id="home" aria-labelledby="hero-title">
+            <div class="hero-copy">
+                <p class="eyebrow">
+                    <span class="eyebrow-line"></span>
+                    Software Engineering Student | Full-Stack Developer
+                </p>
+
+                <h1 id="hero-title">Hi, I'm Helen<span class="accent">.</span></h1>
+
+                <p class="hero-description">
+                    I'm a Software Engineering student passionate about building
+                    practical and meaningful software applications. I work across
+                    frontend and backend development, continuously improving my
+                    technical skills and problem-solving abilities.
+                </p>
+
+                <div class="hero-actions">
+                    <a class="button button-primary" href="#projects">
+                        Explore my projects <span aria-hidden="true">↗</span>
+                    </a>
+
+                    <a class="button button-quiet" href="assets/Helen_Misganaw_CV.pdf" download>
+                        Download CV <span aria-hidden="true">↓</span>
+                    </a>
+                </div>
+
+                <div class="hero-socials">
+                    <a href="https://github.com/HelenMisganaw512" target="_blank" rel="noopener noreferrer">
+                        GitHub ↗
+                    </a>
+
+                    <a href="https://www.linkedin.com/in/helen-misganaw-9a4154437" target="_blank"
+                        rel="noopener noreferrer">
+                        LinkedIn ↗
+                    </a>
+                </div>
+            </div>
+
+            <div class="hero-portrait">
+                <div class="portrait-frame">
+                    <img src="mypic.JPG" alt="Portrait of Helen" class="profile-pic" width="1500" height="2000" />
+                </div>
+
+                <span class="portrait-orbit" aria-hidden="true"></span>
+            </div>
+
+            <a class="scroll-cue" href="#about">
+                <span aria-hidden="true">↓</span>
+                Scroll to explore
+            </a>
         </section>
 
-        <section id="skills">
-            <h2>Skills</h2>
-            <ul class="skills-list">
-                <li>HTML</li>
-                <li>CSS</li>
-                <li>JAVASCRIPT</li>
-                <li>JAVA</li>
-            </ul>
+
+        <section class="content-section page-width reveal" id="about" aria-labelledby="about-title">
+            <div class="section-heading">
+                <p class="eyebrow">A little about me</p>
+
+                <h2 id="about-title">
+                    Building ideas into applications.
+                    <br />
+                    <span class="muted-heading"> Growing across the stack. </span>
+                </h2>
+            </div>
+
+            <div class="section-copy">
+                <p>
+                    I'm Helen, a fourth-year Software Engineering student at Bahir Dar
+                    University with an interest in full-stack web development.
+                </p>
+
+                <p>
+                    I enjoy learning how applications work from the user interface to
+                    the backend, databases, and APIs. Through my projects, I'm
+                    developing practical experience in building applications, solving
+                    problems, and working with different technologies.
+                </p>
+
+                <p>
+                    I'm currently strengthening my skills and looking forward to
+                    opportunities where I can learn, contribute, and grow as a software
+                    developer.
+                </p>
+            </div>
         </section>
 
-        <section id="projects">
-            <h2>Projects</h2>
-            <h3>To-Do List — Kanban Board</h3>
-                <p>A task management app built with HTML, CSS, and JavaScript. Tasks move through To Do, In Progress, and Completed stages, and persist using localStorage.</p>
-                <a href="https://helenmisganaw512.github.io/todo-kanban-app/" target="_blank">View Live Demo</a>
-                <br>
-                <a href="https://github.com/HelenMisganaw512/todo-kanban-app" target="_blank">View Code on GitHub</a>
-            <h3>JS Fundamentals Quiz</h3>
-                <p>A 10-question multiple choice quiz testing knowledge of HTML, CSS, and JavaScript concepts, with instant feedback and scoring.</p>
-                <a href="https://helenmisganaw512.github.io/quiz-app/" target="_blank">View Live Demo</a>
-                <br>
-                <a href="https://github.com/HelenMisganaw512/quiz-app" target="_blank">View Code on GitHub</a>
+        <section class="content-section page-width reveal" id="skills" aria-labelledby="skills-title">
+            <div class="section-heading">
+                <p class="eyebrow">Technologies and tools</p>
+
+                <h2 id="skills-title">My Skills<span class="accent">.</span></h2>
+            </div>
+
+            <div class="skill-groups">
+                <div class="skill-group">
+                    <h3>Frontend Development</h3>
+
+                    <ul class="skills-list">
+                        <li>HTML5</li>
+                        <li>CSS3</li>
+                        <li>JavaScript</li>
+                        <li>React.js</li>
+                        <li>Responsive Design</li>
+                    </ul>
+                </div>
+
+                <div class="skill-group">
+                    <h3>Backend Development</h3>
+
+                    <ul class="skills-list">
+                        <li>Node.js</li>
+                        <li>Express.js</li>
+                        <li>REST APIs</li>
+                        <li>SQLite</li>
+                        <li>SQL</li>
+                    </ul>
+                </div>
+
+                <div class="skill-group">
+                    <h3>Programming Languages</h3>
+
+                    <ul class="skills-list">
+                        <li>JavaScript</li>
+                        <li>Java</li>
+                        <li>Python</li>
+                    </ul>
+                </div>
+
+                <div class="skill-group">
+                    <h3>Tools and Technologies</h3>
+
+                    <ul class="skills-list">
+                        <li>Git</li>
+                        <li>GitHub</li>
+                        <li>VS Code</li>
+                        <li>Vite</li>
+                    </ul>
+                </div>
+            </div>
         </section>
 
-    <section id="contact">
-    <h2>Contact Me</h2>
-    <p>Email: <a href="mailto:helenmisganaw500@gmail.com">helenmisganaw500@gmail.com</a></p>
-    <p>GitHub: <a href="https://github.com/HelenMisganaw512" target="_blank">github.com/HelenMisganaw512</a></p>
-    <p>LinkedIn: <a href="https://www.linkedin.com/in/helen-misganaw-9a4154437" target="_blank">linkedin.com/in/helen-misganaw</a></p>
-</section>
+        <section class="projects-section page-width reveal" id="projects" aria-labelledby="projects-title">
+            <div class="section-heading projects-heading">
+                <div>
+                    <p class="eyebrow">Selected work</p>
 
-    <script src="script.js"></script>
-    </body>
+                    <h2 id="projects-title">
+                        Featured Projects<span class="accent">.</span>
+                    </h2>
+                </div>
+
+                <p class="projects-intro">
+                    A selection of projects that reflect my learning, technical skills,
+                    and development journey.
+                </p>
+            </div>
+
+            <div class="project-grid">
+
+                <article class="project-card project-card-featured">
+                    <div class="project-preview project-preview-jobtrack">
+                        <div class="preview-content">
+                            <span class="preview-number">01 / FULL-STACK</span>
+                            <span class="preview-title">JobTrack</span>
+                            <span class="preview-subtitle">
+                                Manage your job applications in one place.
+                            </span>
+                        </div>
+
+                        <span class="preview-label">Full-stack application</span>
+                    </div>
+
+                    <div class="project-content">
+                        <div class="project-topline">
+                            <span class="project-index">01</span>
+
+                            <span class="project-highlight"> Featured project </span>
+                        </div>
+
+                        <h3>JobTrack</h3>
+
+                        <p class="project-description">
+                            A full-stack job and internship application tracking platform
+                            that helps users organize and monitor their application
+                            progress.
+                        </p>
+
+                        <ul class="project-features">
+                            <li>Dashboard displaying application statistics</li>
+
+                            <li>Create, view, update, and delete applications</li>
+
+                            <li>Search and filter job applications</li>
+
+                            <li>REST API and SQLite database integration</li>
+                        </ul>
+
+                        <ul class="project-tags">
+                            <li>React</li>
+                            <li>JavaScript</li>
+                            <li>Node.js</li>
+                            <li>Express.js</li>
+                            <li>SQLite</li>
+                        </ul>
+
+                        <div class="project-links">
+                            <a class="button button-primary" href="https://github.com/HelenMisganaw512/JobTrack"
+                                target="_blank" rel="noopener noreferrer">
+                                View Source Code <span aria-hidden="true">↗</span>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+
+                <article class="project-card">
+                    <div class="project-preview project-preview-university">
+                        <div class="preview-content">
+                            <span class="preview-number">02 / WEB APPLICATION</span>
+                            <span class="preview-title">University Management</span>
+                            <span class="preview-subtitle">
+                                A platform for managing university information.
+                            </span>
+                        </div>
+
+                        <span class="preview-label">Academic project</span>
+                    </div>
+
+                    <div class="project-content">
+                        <div class="project-topline">
+                            <span class="project-index">02</span>
+
+                            <span class="project-mark" aria-hidden="true">↗</span>
+                        </div>
+
+                        <h3>University Management System</h3>
+
+                        <p class="project-description">
+                            A web-based university management application designed to
+                            organize academic information through role-based dashboards.
+                        </p>
+
+                        <ul class="project-features">
+                            <li>Admin, teacher, and student interfaces</li>
+
+                            <li>Manage students, teachers, and courses</li>
+
+                            <li>Enrollment and grade management</li>
+
+                            <li>PDF and CSV report exporting</li>
+                        </ul>
+
+                        <ul class="project-tags">
+                            <li>HTML</li>
+                            <li>CSS</li>
+                            <li>JavaScript</li>
+                            <li>Local Storage</li>
+                            <li>jsPDF</li>
+                        </ul>
+
+                        <div class="project-links">
+                            <a class="button button-primary"
+                                href="https://github.com/HelenMisganaw512/university-management-system" target="_blank"
+                                rel="noopener noreferrer">
+                                View Source Code <span aria-hidden="true">↗</span>
+                            </a>
+                        </div>
+                    </div>
+                </article>
+
+
+                <article class="project-card">
+                    <div class="project-preview project-preview-campus">
+                        <div class="preview-content">
+                            <span class="preview-number">03 / IN DEVELOPMENT</span>
+                            <span class="preview-title">CampusConnect</span>
+                            <span class="preview-subtitle">
+                                A student-focused opportunity platform.
+                            </span>
+                        </div>
+
+                        <span class="preview-label">Work in progress</span>
+                    </div>
+
+                    <div class="project-content">
+                        <div class="project-topline">
+                            <span class="project-index">03</span>
+
+                            <span class="project-mark" aria-hidden="true">↗</span>
+                        </div>
+
+                        <h3>CampusConnect</h3>
+
+                        <p class="project-description">
+                            A student-focused platform centered on discovering internships
+                            and opportunities. The project is currently in development.
+                        </p>
+
+                        <ul class="project-features">
+                            <li>Frontend development in progress</li>
+
+                            <li>Built with React and JavaScript</li>
+                        </ul>
+
+                        <ul class="project-tags">
+                            <li>React</li>
+                            <li>JavaScript</li>
+                        </ul>
+
+                        <div class="project-links">
+                            <span class="project-status"> Currently in development </span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+
+        <section class="content-section page-width reveal" id="education" aria-labelledby="education-title">
+            <div class="section-heading">
+                <p class="eyebrow">My academic background</p>
+
+                <h2 id="education-title">Education<span class="accent">.</span></h2>
+            </div>
+
+            <div class="section-copy education-content">
+                <h3>Bachelor of Science in Software Engineering</h3>
+
+                <p class="education-institution">Bahir Dar University</p>
+
+                <p>2023 – 2028 (Expected)</p>
+
+                <p>
+                    Building a foundation in software development, programming,
+                    databases, and software engineering principles.
+                </p>
+            </div>
+        </section>
+
+
+        <section class="contact-section page-width reveal" id="contact" aria-labelledby="contact-title">
+            <div class="contact-copy">
+                <p class="eyebrow">Have a question or opportunity?</p>
+
+                <h2 id="contact-title">Let's connect<span class="accent">.</span></h2>
+
+                <p>
+                    I'm open to learning opportunities, collaboration, and software
+                    engineering internship opportunities. Feel free to reach out!
+                </p>
+
+                <a class="button button-primary cv-contact-button" href="assets/Helen_Misganaw_CV.pdf" download>
+                    Download My CV <span aria-hidden="true">↓</span>
+                </a>
+            </div>
+
+            <div class="contact-links">
+                <a href="mailto:helenmisganaw500@gmail.com">
+                    Email
+
+                    <span>helenmisganaw500@gmail.com</span>
+
+                    <span class="contact-arrow" aria-hidden="true">↗</span>
+                </a>
+
+                <a href="https://github.com/HelenMisganaw512" target="_blank" rel="noopener noreferrer">
+                    GitHub
+
+                    <span>github.com/HelenMisganaw512</span>
+
+                    <span class="contact-arrow" aria-hidden="true">↗</span>
+                </a>
+
+                <a href="https://www.linkedin.com/in/helen-misganaw-9a4154437" target="_blank"
+                    rel="noopener noreferrer">
+                    LinkedIn
+
+                    <span>linkedin.com/in/helen-misganaw</span>
+
+                    <span class="contact-arrow" aria-hidden="true">↗</span>
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer page-width">
+        <a class="brand" href="#home" aria-label="Helen, back to top">
+            helen<span>.</span>
+        </a>
+
+        <p>Designed and built with care.</p>
+
+        <a href="#home" class="back-to-top"> Back to top ↑ </a>
+    </footer>
+</body>
+
 </html>
